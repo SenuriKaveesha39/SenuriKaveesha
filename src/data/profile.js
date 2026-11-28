@@ -1,3 +1,4 @@
+
 export const profile = {
   name: 'Senuri Kaveesha',
   title: 'Software Engineer | Applied ML & LLM Systems',
@@ -64,15 +65,43 @@ export const skillGroups = [
 ];
 
 export const personalSkills = [
-  'Analytical Reasoning', 'Team Collaboration', 'Quick Adaptation to Change', 'Precision in Task Management',
+  'Analytical Reasoning',
+  'Team Collaboration',
+  'Quick Adaptation to Change',
+  'Precision in Task Management',
 ];
 
 export const experience = [
   {
+    role: 'Software Engineer (Contractor)',
+    company: 'Novigi Pty Ltd',
+    period: 'September 2026 — Present',
+    current: true,
+    points: [
+      'Developing AI-powered automation solutions for Australian superannuation processes, reducing manual processing effort by 75% through intelligent workflow automation and AI integration.',
+      'Contributing to end-to-end enterprise application development, including system architecture, backend integrations, database management, and AI workflow implementation.',
+      'Working with Python, Appian, Redis, and SQL to develop and integrate enterprise automation solutions.',
+      'Implementing intelligent workflows and business process automation to streamline complex superannuation operations.',
+    ],
+    tech: ['Python', 'Appian', 'Redis', 'SQL', 'AI Automation', 'Enterprise Systems'],
+  },
+  {
+    role: 'Software Engineer',
+    company: 'Veracity Digital (Pvt) Ltd',
+    period: 'September 2026 — Present',
+    current: true,
+    points: [
+      'Joined the AI Engineering team, contributing to the development of AI-powered automation solutions and agentic systems for enterprise applications.',
+      'Developing intelligent AI agents and automated workflows, integrating LLM capabilities, business rules, and enterprise systems to streamline complex business processes.',
+      'Working on AI-driven solutions that combine backend engineering, intelligent automation, and enterprise application integrations.',
+      'Contributing to the design and implementation of scalable AI-powered systems and automated business workflows.',
+    ],
+    tech: ['Python', 'LLMs', 'AI Agents', 'AI Automation', 'Appian', 'Enterprise Integrations'],
+  },
+  {
     role: 'Associate Software Engineer',
     company: 'Veracity Digital (Pvt) Ltd',
-    period: 'January 2026 — Present',
-    current: true,
+    period: 'January 2026 — September 2026',
     points: [
       'Designed and developed software systems, including real-time intelligent web apps for real-world applications.',
       'Built and maintained scalable microservices using Python (backend) and React (frontend), ensuring seamless system integration and performance.',
